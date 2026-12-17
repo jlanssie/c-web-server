@@ -24,14 +24,6 @@ The server accepts `GET`, `POST`, `PUT`, and `DELETE` for any path. It logs the 
 
 Invalid requests receive `400`; unsupported methods receive `405` with an `Allow` header. Oversized bodies receive `413`, expectations receive `417`, oversized headers receive `431`, and transfer encoding receives `501`. Request payloads are written to the console, so avoid sending secrets.
 
-## Tests
-
-With Python 3 installed when configuring CMake, run:
-
-```shell
-ctest --test-dir build -C Release --output-on-failure
-```
-
 The integration tests use a separate test build on an automatically assigned local port; the normal server always uses port 8080.
 
 ## Contributing
@@ -40,4 +32,4 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 ## License
 
-[GNU GPL 3.0](LICENSE)
+[GNU GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)

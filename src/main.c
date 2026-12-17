@@ -1,4 +1,3 @@
-/* C port of rust-web-server, 2026-12-17. See LICENSE (GNU GPL 3.0). */
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -69,7 +68,6 @@ static int read_byte(Reader *reader, unsigned char *byte) {
   return 1;
 }
 
-/* Rust's String::from_utf8 rejects invalid UTF-8 in each header line. */
 static int valid_utf8(const unsigned char *text, size_t length) {
   size_t i = 0;
   while (i < length) {

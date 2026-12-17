@@ -4,20 +4,18 @@ A C port of the [Rust web server](https://github.com/jlanssie/rust-web-server). 
 
 ## Build
 
-Install CMake 3.16 or newer and a C11 compiler (for example, Visual Studio with the C++ desktop development workload on Windows, or GCC/Clang on Linux or macOS). From this directory:
+Compile with GCC. 
 
 ```shell
-cmake -S . -B build
-cmake --build build --config Release
+gcc -o src/main src/main.c
 ```
 
 ## Usage
 
-Run `build/Release/c-web-server.exe` on Windows with Visual Studio, or `build/c-web-server` with a single-configuration generator on Linux or macOS. Stop the server with Ctrl+C.
+Run the compiled `main` file. 
 
 ```shell
-curl -i http://127.0.0.1:8080/example
-curl -i -X POST -d "hello" http://127.0.0.1:8080/example
+./scr/main
 ```
 
 The server accepts `GET`, `POST`, `PUT`, and `DELETE` for any path. It logs the method, path (without the query string), and escaped payload, and returns `200 OK` with `OK\n`. It closes each connection after one response. Headers are limited to 16 KiB and bodies to 1 MiB; `Transfer-Encoding` and `Expect` are not supported. The socket read and write timeouts are 10 seconds. This is a minimal local server, not a production HTTP implementation.

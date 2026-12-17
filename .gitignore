@@ -1,4 +1,26 @@
 # ==========================================
+# C build artifacts
+# ==========================================
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+cmake-build-*/
+__pycache__/
+*.py[cod]
+
+# ==========================================
 # 1. OPERATING SYSTEM & ARCHIVES
 # ==========================================
 .DS_Store
